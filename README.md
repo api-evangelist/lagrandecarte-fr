@@ -64,5 +64,113 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-La Grande Carte is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://lagrandecarte.fr
+La Grande Carte provides public read‑only access to French open data, including regions, departments, communes, cadastral parcels, property valuation (DVF), energy performance (DPE), risk data and INSEE statistics. The API follows OpenAPI 3.1, offers 12 endpoints under /api/v1/, and requires a free X‑API‑Key for higher‑quota plans. Data is licensed under Etalab Licence Ouverte 2.0, allowing commercial reuse with attribution.
+
+**Areas:** Company · OpenData · France · Geospatial · RealEstate · Environment
+
+## La Grande Carte on APIs.io
+
+Everything profiled for La Grande Carte is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lagrandecarte-fr/](https://apis.io/providers/lagrandecarte-fr/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [La Grande Carte Adresses API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-adresses-api/) — Geocoding through the Base Adresse Nationale.
+- [La Grande Carte Communes API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-communes-api/) — ~35 000 communes, overseas included.
+- [La Grande Carte Départements API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-departements-api/) — 101 départements — metropolitan France, Corsica and the five overseas départements (971–974, 976).
+- [La Grande Carte Parcelles API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-parcelles-api/) — 94.6 M cadastral parcels.
+- [La Grande Carte Régions API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-regions-api/) — 18 régions.
+- [La Grande Carte Service API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-service-api/) — Discovery, no key required.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [La Grande Carte Agentic Access](https://apis.io/agentic-access/lagrandecarte-fr/lagrandecarte-fr-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Lagrandecarte Fr Context](https://apis.io/jsonld/lagrandecarte-fr/lagrandecarte-fr-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [La Grande Carte API Rules](https://apis.io/rules/lagrandecarte-fr/lagrandecarte-fr-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [La Grande Carte Authentication](https://apis.io/security/lagrandecarte-fr/lagrandecarte-fr-authentication/)
+- [La Grande Carte Domain Security](https://apis.io/security/lagrandecarte-fr/lagrandecarte-fr-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://lagrandecarte.fr)
+- [Documentation](https://lagrandecarte.fr/api-doc)
+- [Terms of service](https://lagrandecarte.fr/terms)
+- [Privacy policy](https://lagrandecarte.fr/privacy)
+
+## API Evangelist rating
+
+**Kin Score 40.1** — developing · rubric 0.27.0 · scored 2026-12-21
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 54.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 21.1 |
+
+**Agent readiness 52.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lagrandecarte-fr/](https://apis.io/providers/lagrandecarte-fr/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for La Grande Carte: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lagrandecarte-fr/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
