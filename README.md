@@ -66,20 +66,21 @@
 
 La Grande Carte provides public read‑only access to French open data, including regions, departments, communes, cadastral parcels, property valuation (DVF), energy performance (DPE), risk data and INSEE statistics. The API follows OpenAPI 3.1, offers 12 endpoints under /api/v1/, and requires a free X‑API‑Key for higher‑quota plans. Data is licensed under Etalab Licence Ouverte 2.0, allowing commercial reuse with attribution.
 
-**Areas:** Company · OpenData · France · Geospatial · RealEstate · Environment
+**Areas:** Company · Open Data · France · Geospatial · Real Estate · Environment
 
 ## La Grande Carte on APIs.io
 
 Everything profiled for La Grande Carte is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lagrandecarte-fr/](https://apis.io/providers/lagrandecarte-fr/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (7)
 
-- [La Grande Carte Adresses API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-adresses-api/) — Geocoding through the Base Adresse Nationale.
 - [La Grande Carte Communes API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-communes-api/) — ~35 000 communes, overseas included.
 - [La Grande Carte Départements API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-departements-api/) — 101 départements — metropolitan France, Corsica and the five overseas départements (971–974, 976).
 - [La Grande Carte Parcelles API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-parcelles-api/) — 94.6 M cadastral parcels.
 - [La Grande Carte Régions API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-regions-api/) — 18 régions.
 - [La Grande Carte Service API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-service-api/) — Discovery, no key required.
+- [La Grande Carte MCP Server](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-mcp-api/) — MCP server exposing AI tool interfaces.
+- [La Grande Carte Adresses API](https://apis.io/apis/lagrandecarte-fr/lagrandecarte-fr-adresses-api/) — Geocoding through the Base Adresse Nationale.
 
 ### Published properties
 
@@ -90,6 +91,17 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [La Grande Carte Agentic Access](https://apis.io/agentic-access/lagrandecarte-fr/lagrandecarte-fr-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CodeNameList](https://apis.io/schemas/lagrandecarte-fr/lagrandecarte-fr-code-name-list/)
+- [Commune](https://apis.io/schemas/lagrandecarte-fr/lagrandecarte-fr-commune/)
+- [Departement](https://apis.io/schemas/lagrandecarte-fr/lagrandecarte-fr-departement/)
+- [Enrichments](https://apis.io/schemas/lagrandecarte-fr/lagrandecarte-fr-enrichments/)
+- [Parcelle](https://apis.io/schemas/lagrandecarte-fr/lagrandecarte-fr-parcelle/)
+- [Region](https://apis.io/schemas/lagrandecarte-fr/lagrandecarte-fr-region/)
 
 #### JSON-LD (1)
 
@@ -121,36 +133,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.1** — developing · rubric 0.27.0 · scored 2026-12-21
+**Kin Score 44.5** — developing · rubric 0.43.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 54.8 |
+| Discoverability | 75.0 |
+| Contract quality | 69.4 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 27.9 |
-| Access clarity | 21.1 |
+| Developer ergonomics | 27.2 |
+| Access clarity | 17.0 |
 
-**Agent readiness 52.3** — agent-ready (gated down from agent-native)
+**Agent readiness 61.3** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
-| Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Idempotency | na |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
-| Rate Limit Signal | — |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
@@ -158,8 +170,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 22.0** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lagrandecarte-fr/](https://apis.io/providers/lagrandecarte-fr/).
 
